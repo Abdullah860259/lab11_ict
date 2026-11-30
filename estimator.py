@@ -16,6 +16,7 @@ transfer_minutes = transfer_seconds / 60
 # printing output
 print("Student:", student_name) 
 print("Total storage (MB):", total_mb)
+# checking the needGB variable to print total storage in GB
 if needGB:
     print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
